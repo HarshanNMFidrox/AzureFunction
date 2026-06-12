@@ -1,0 +1,15 @@
+{
+  "profiles": {
+    "EmailAzureFunction": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7238"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker",
+      "launchUrl": "{Scheme}://{ServiceHost}:{ServicePort}",
+      "containerRunArguments": "--init",
+      "httpPort": 31550,
+      "useSSL": false
+    }
+  }
+}
